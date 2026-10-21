@@ -78,7 +78,7 @@ git init
 git add .
 git commit -m "feat: initial portfolio with live google play auto-discovery"
 git branch -M main
-git remote add origin https://github.com/<YOUR_GITHUB_USERNAME>/<YOUR_REPO_NAME>.git
+git remote add origin https://github.com/SubhankarBagchi/Suhankarbagchi.git
 git push -u origin main
 ```
 
