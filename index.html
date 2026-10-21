@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subhankar Bagchi | Android Software Engineer &amp; Google Play Publisher</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Portfolio of Subhankar Bagchi, Android Software Engineer &amp; Google Play developer (Console ID: 8916256043818582519) with published mobile applications including Musify, Force 5G Only, and PDF Sign." />
+  <meta name="keywords" content="Subhankar Bagchi, 8916256043818582519, Android Developer, Mobile Engineer, Kotlin, Jetpack Compose, Google Play Console, Musify, 5G Only, PDF Sign, Android Apps" />
+  <meta name="author" content="Subhankar Bagchi" />
+  <meta name="theme-color" content="#0b0f19" />
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://play.google.com/store/apps/developer?id=Subhankar+Bagchi" />
+  <meta property="og:title" content="Subhankar Bagchi | Android Software Engineer &amp; Google Play Publisher" />
+  <meta property="og:description" content="Explore published Android applications, live download telemetry, and mobile engineering projects by Subhankar Bagchi." />
+  <meta property="og:image" content="./assets/avatar.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Subhankar Bagchi | Android Software Engineer" />
+  <meta name="twitter:description" content="Explore published Android apps on Google Play by Subhankar Bagchi." />
+  <meta name="twitter:image" content="./assets/avatar.jpg" />
+
+  <!-- Google Fonts: Outfit & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+
+  <!-- Ambient Grid Background -->
+  <div class="bg-grid-pattern" aria-hidden="true"></div>
+
+  <!-- ==========================================================================
+       NAVIGATION BAR
+       ========================================================================== -->
+  <header class="site-header" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-brand" aria-label="Subhankar Bagchi Homepage">
+        <div class="brand-icon-box">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993.0001.5511-.4483.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.4107 13.8533 8.081 12 8.081s-3.5902.3297-5.1367.8687L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Subhankar Bagchi</span>
+          <span class="brand-tag">Android Engineer</span>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#apps" class="nav-link">Apps</a></li>
+          <li><a href="#stats-bar" class="nav-link">Metrics</a></li>
+          <li><a href="#architecture" class="nav-link">Architecture</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="nav-actions">
+        <a 
+          href="https://play.google.com/store/apps/developer?id=Subhankar+Bagchi" 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          class="btn btn-play-pill"
+          id="nav-play-store-btn"
+          aria-label="Visit Subhankar Bagchi on Google Play Store"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M3.609 1.814L13.793 12 3.61 22.186a2.38 2.38 0 0 1-.22-.988V2.802c0-.36.08-.7.22-.988zm11.242 11.244l2.42 2.42-11.83 6.787 9.41-9.207zm2.42-2.116l-2.42 2.42-9.41-9.208 11.83 6.788zm1.057 1.058l3.056 1.752a1.47 1.47 0 0 1 0 2.548l-3.056 1.752-2.128-2.128 2.128-2.124z"/>
+          </svg>
+          Play Console
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="mobile-toggle" id="mobile-menu-btn" aria-label="Toggle mobile menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <a href="#apps" class="mobile-drawer-link">Google Play Apps</a>
+    <a href="#stats-bar" class="mobile-drawer-link">Key Metrics</a>
+    <a href="#architecture" class="mobile-drawer-link">Architecture &amp; Skills</a>
+    <a href="#about" class="mobile-drawer-link">About Developer</a>
+    <a href="#contact" class="mobile-drawer-link">Contact</a>
+    <a 
+      href="https://play.google.com/store/apps/developer?id=Subhankar+Bagchi" 
+      target="_blank" 
+      rel="noopener noreferrer" 
+      class="btn btn-primary"
+      style="margin-top: 10px;"
+    >
+      Open Google Play Store
+    </a>
+  </div>
+
+  <main>
+    <!-- ==========================================================================
+         HERO SECTION
+         ========================================================================== -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-header-pills">
+            <div class="pill-badge">
+              <span class="pulse-dot"></span>
+              <span>Available for Mobile &amp; Android Engineering</span>
+            </div>
+
+            <div class="dev-id-badge" title="Official Google Play Console Developer ID">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/>
+              </svg>
+              <span>ID: 8916256043818582519</span>
+            </div>
+          </div>
+
+          <h1 class="hero-title">
+            Crafting High-Performance <span class="gradient-text">Android Apps</span> for Millions.
+          </h1>
+
+          <p class="hero-desc">
+            Hi, I’m <strong>Subhankar Bagchi</strong>. I architect, develop, and publish resilient native Android applications with Kotlin, Jetpack Compose, and clean reactive architecture. Auto-syncing live apps directly from Google Play.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#apps" class="btn btn-primary" id="hero-explore-btn">
+              <span>Explore My Apps</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <polyline points="19 12 12 19 5 12"></polyline>
+              </svg>
+            </a>
+
+            <a 
+              href="https://play.google.com/store/apps/developer?id=Subhankar+Bagchi" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="btn btn-secondary"
+              id="hero-playstore-btn"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M3.609 1.814L13.793 12 3.61 22.186a2.38 2.38 0 0 1-.22-.988V2.802c0-.36.08-.7.22-.988zm11.242 11.244l2.42 2.42-11.83 6.787 9.41-9.207zm2.42-2.116l-2.42 2.42-9.41-9.208 11.83 6.788zm1.057 1.058l3.056 1.752a1.47 1.47 0 0 1 0 2.548l-3.056 1.752-2.128-2.128 2.128-2.124z"/>
+              </svg>
+              <span>Play Store Profile</span>
+            </a>
+          </div>
+
+          <div class="hero-badges-row">
+            <span class="tech-tag">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
+              Kotlin First
+            </span>
+            <span class="tech-tag">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 2 7 12 12 22 7 12 2"/></svg>
+              Jetpack Compose
+            </span>
+            <span class="tech-tag">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 19h20L12 2z"/></svg>
+              Coroutines &amp; Flow
+            </span>
+            <span class="tech-tag">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="6"/></svg>
+              Media3 &amp; ExoPlayer
+            </span>
+          </div>
+        </div>
+
+        <!-- Hero Mockup & Dynamic Overlay Cards -->
+        <div class="hero-visual">
+          <div class="hero-card-wrapper">
+            <div class="hero-glow-blob" aria-hidden="true"></div>
+
+            <!-- Floating Top Card -->
+            <div class="floating-overlay-card floating-top-right">
+              <div class="mini-card-icon">
+                <img src="./assets/icons/musify.png" alt="Musify" />
+              </div>
+              <div class="mini-card-info">
+                <span class="mini-card-title">Musify: Music</span>
+                <span class="mini-card-sub">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  4.5 ★ Rating
+                </span>
+              </div>
+            </div>
+
+            <!-- Central Mockup Image -->
+            <div class="hero-main-image-card">
+              <img 
+                src="./assets/hero_mockup.jpg" 
+                alt="Modern Android Music Application Interface by Subhankar Bagchi" 
+                loading="eager"
+              />
+            </div>
+
+            <!-- Floating Bottom Card -->
+            <div class="floating-overlay-card floating-bottom-left">
+              <div class="mini-card-icon">
+                <img src="./assets/icons/force5g.png" alt="Force 5G Only" />
+              </div>
+              <div class="mini-card-info">
+                <span class="mini-card-title">Force 5G Only</span>
+                <span class="mini-card-sub" style="color: var(--accent-cyan);">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  NR / LTE Mode Lock
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         METRICS / STATS SECTION (LIVE DYNAMIC DETECTION)
+         ========================================================================== -->
+    <section class="stats-section" id="stats-bar">
+      <div class="container">
+        <div class="stats-card-container">
+          <div class="stat-item">
+            <div class="stat-value" id="stat-total-apps" data-target="6" data-suffix="+">6+</div>
+            <div class="stat-label">Active Play Store Apps</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" id="stat-total-downloads" data-target="15" data-suffix="K+">15K+</div>
+            <div class="stat-label">Total Verified Downloads</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" id="stat-avg-rating" data-target="4.6" data-suffix=" ★" data-decimal="true">4.6 ★</div>
+            <div class="stat-label">Average Store Rating</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" id="stat-total-reviews" data-target="430" data-suffix="+">430+</div>
+            <div class="stat-label">Verified User Reviews</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         APPS SHOWCASE SECTION (AUTO-DISCOVERED APPS)
+         ========================================================================== -->
+    <section class="showcase-section" id="apps">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Production Portfolio</span>
+          <h2 class="section-title">Published Google Play Apps</h2>
+          <p class="section-desc">
+            Automatically detected from Google Play Console. Any new app published under Subhankar Bagchi is synced in real-time.
+          </p>
+        </div>
+
+        <!-- Live Telemetry Status Bar -->
+        <div class="live-telemetry-bar">
+          <div class="telemetry-status-group">
+            <span class="pulse-dot"></span>
+            <span><strong>Google Play Telemetry:</strong> Live Sync Active</span>
+            <span class="telemetry-time" id="live-sync-time">Play Store Synced</span>
+          </div>
+          <button type="button" class="sync-refresh-btn" id="btn-sync-stats" title="Check Google Play for updated installs and new apps">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+            <span>Sync Live Stats</span>
+          </button>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="category-filter-bar" role="tablist" aria-label="Filter applications by category">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Apps (6)</button>
+          <button class="filter-btn" data-filter="media" role="tab" aria-selected="false">Audio &amp; Media</button>
+          <button class="filter-btn" data-filter="utilities" role="tab" aria-selected="false">Utilities &amp; Network</button>
+          <button class="filter-btn" data-filter="productivity" role="tab" aria-selected="false">Productivity &amp; PDF</button>
+        </div>
+
+        <!-- Dynamic Grid of Apps (rendered by main.js) -->
+        <div class="apps-grid" id="apps-grid">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         ENGINEERING PILLARS & ARCHITECTURE
+         ========================================================================== -->
+    <section class="pillars-section" id="architecture">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Engineering Foundation</span>
+          <h2 class="section-title">Architected for Speed &amp; Reliability</h2>
+          <p class="section-desc">
+            How I engineer mobile solutions from low-level Android OS APIs to smooth, 120Hz declarative UI.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-icon-box">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Modern Compose &amp; Material 3</h3>
+            <p class="pillar-desc">
+              100% declarative UI built with Jetpack Compose, dynamic color theming, adaptive layouts for tablets and foldables, and smooth 120Hz gesture handling.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon-box">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polygon points="10 8 16 12 10 16 10 8"></polygon>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Media3 &amp; Hardware Telemetry</h3>
+            <p class="pillar-desc">
+              Deep expertise in background audio services (Media3 ExoPlayer), radio hardware hooks (TelephonyManager), and Storage Access Framework (SAF).
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon-box">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Privacy &amp; Google Play Vetting</h3>
+            <p class="pillar-desc">
+              Strict adherence to Google Play policies, Android 14/15 Target SDK requirements, Data Safety disclosures, ProGuard/R8 minimization, and zero data leakage.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         ABOUT THE DEVELOPER
+         ========================================================================== -->
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <!-- Developer Profile Card -->
+        <div class="about-card-wrapper">
+          <div class="about-avatar-card">
+            <div class="avatar-image-container">
+              <img src="./assets/avatar.jpg" alt="Subhankar Bagchi" />
+            </div>
+            <h3 class="dev-name">Subhankar Bagchi</h3>
+            <div class="dev-role">Android &amp; Mobile Software Engineer</div>
+            <div class="dev-id-tag-wrap">
+              <span class="dev-id-badge">Console ID: 8916256043818582519</span>
+            </div>
+            <div class="dev-location">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <span>Tempe, AZ / India &bull; ASU Affiliate</span>
+            </div>
+
+            <div class="dev-socials">
+              <a 
+                href="https://play.google.com/store/apps/developer?id=Subhankar+Bagchi" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                class="social-icon-btn"
+                title="Google Play Developer Profile"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M3.609 1.814L13.793 12 3.61 22.186a2.38 2.38 0 0 1-.22-.988V2.802c0-.36.08-.7.22-.988zm11.242 11.244l2.42 2.42-11.83 6.787 9.41-9.207zm2.42-2.116l-2.42 2.42-9.41-9.208 11.83 6.788zm1.057 1.058l3.056 1.752a1.47 1.47 0 0 1 0 2.548l-3.056 1.752-2.128-2.128 2.128-2.124z"/>
+                </svg>
+              </a>
+
+              <a 
+                href="https://github.com/Subhankar-Bagchi" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                class="social-icon-btn"
+                title="GitHub Profile"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+              </a>
+
+              <button 
+                type="button" 
+                class="social-icon-btn" 
+                onclick="copyEmail('support@allinone.org.in')" 
+                title="Copy developer email"
+                aria-label="Copy developer email"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bio & Skills Breakdown -->
+        <div class="about-content-box">
+          <span class="section-tag">About Me</span>
+          <h3>Obsessed with Clean Architecture &amp; Frictionless Mobile UX</h3>
+          <p class="about-bio">
+            I am an Android developer with proven experience shipping full-cycle mobile applications directly to Google Play. My development philosophy centers on creating apps that are lightning-fast, respect battery and memory budgets, and solve genuine problems for everyday users.
+          </p>
+
+          <div class="skills-grid">
+            <div class="skill-category-card">
+              <div class="skill-category-header">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                <span>Core Android &amp; UI</span>
+              </div>
+              <div class="skill-tags-list">
+                <span class="skill-badge">Kotlin</span>
+                <span class="skill-badge">Jetpack Compose</span>
+                <span class="skill-badge">Material Design 3</span>
+                <span class="skill-badge">Custom Canvas</span>
+                <span class="skill-badge">XML Layouts</span>
+              </div>
+            </div>
+
+            <div class="skill-category-card">
+              <div class="skill-category-header">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                <span>Architecture &amp; Data</span>
+              </div>
+              <div class="skill-tags-list">
+                <span class="skill-badge">MVVM / MVI</span>
+                <span class="skill-badge">Coroutines &amp; Flow</span>
+                <span class="skill-badge">Room SQLite</span>
+                <span class="skill-badge">Koin / Hilt DI</span>
+                <span class="skill-badge">Clean Architecture</span>
+              </div>
+            </div>
+
+            <div class="skill-category-card">
+              <div class="skill-category-header">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                <span>Audio, Media &amp; Files</span>
+              </div>
+              <div class="skill-tags-list">
+                <span class="skill-badge">Media3 / ExoPlayer</span>
+                <span class="skill-badge">Audio Focus</span>
+                <span class="skill-badge">Storage Access Framework</span>
+                <span class="skill-badge">PDF Rendering Engine</span>
+                <span class="skill-badge">WorkManager</span>
+              </div>
+            </div>
+
+            <div class="skill-category-card">
+              <div class="skill-category-header">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <span>Release &amp; Optimization</span>
+              </div>
+              <div class="skill-tags-list">
+                <span class="skill-badge">Google Play Console</span>
+                <span class="skill-badge">ProGuard / R8</span>
+                <span class="skill-badge">AAB Optimization</span>
+                <span class="skill-badge">Data Safety</span>
+                <span class="skill-badge">Git &amp; CI/CD</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         CONTACT & INQUIRIES SECTION
+         ========================================================================== -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card-box">
+          <div class="contact-info-col">
+            <span class="section-tag">Let's Connect</span>
+            <h3>Have a Project or App Inquiry?</h3>
+            <p>
+              Whether you need a dedicated Android software engineer, have a partnership proposal for my existing Play Store applications, or want to collaborate on mobile software, feel free to reach out.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-method-item" onclick="copyEmail('support@allinone.org.in')">
+                <div class="contact-icon-bubble">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div class="contact-method-text">
+                  <div class="method-label">Developer Support Email</div>
+                  <div class="method-value">support@allinone.org.in</div>
+                </div>
+                <span class="copy-hint">Click to Copy</span>
+              </div>
+
+              <div class="contact-method-item" onclick="copyEmail('sbagch12@asu.edu')">
+                <div class="contact-icon-bubble">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+                </div>
+                <div class="contact-method-text">
+                  <div class="method-label">Academic / Direct Contact</div>
+                  <div class="method-value">sbagch12@asu.edu</div>
+                </div>
+                <span class="copy-hint">Click to Copy</span>
+              </div>
+
+              <a 
+                href="https://play.google.com/store/apps/developer?id=Subhankar+Bagchi" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                class="contact-method-item"
+              >
+                <div class="contact-icon-bubble">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3.609 1.814L13.793 12 3.61 22.186a2.38 2.38 0 0 1-.22-.988V2.802c0-.36.08-.7.22-.988zm11.242 11.244l2.42 2.42-11.83 6.787 9.41-9.207zm2.42-2.116l-2.42 2.42-9.41-9.208 11.83 6.788zm1.057 1.058l3.056 1.752a1.47 1.47 0 0 1 0 2.548l-3.056 1.752-2.128-2.128 2.128-2.124z"/>
+                  </svg>
+                </div>
+                <div class="contact-method-text">
+                  <div class="method-label">Google Play Console &bull; ID: 8916256043818582519</div>
+                  <div class="method-value">Subhankar Bagchi Developer Page</div>
+                </div>
+                <span class="copy-hint" style="color: var(--accent-cyan);">Visit Store &rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="form-name" class="form-label">Your Name</label>
+              <input type="text" id="form-name" class="form-input" placeholder="e.g. Alex Johnson" required />
+            </div>
+
+            <div class="form-group">
+              <label for="form-email" class="form-label">Email Address</label>
+              <input type="email" id="form-email" class="form-input" placeholder="alex@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="form-message" class="form-label">Your Message</label>
+              <textarea id="form-message" class="form-textarea" placeholder="Describe your inquiry, project scope, or feedback..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="form-submit-btn">
+              <span>Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       INTERACTIVE APP DETAILS MODAL
+       ========================================================================== -->
+  <div class="modal-backdrop" id="app-modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-container">
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close dialog">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+
+      <div class="modal-header">
+        <img src="./assets/icons/musify.png" alt="" class="modal-app-icon" id="modal-icon" />
+        <div>
+          <h3 class="modal-app-title" id="modal-title">App Title</h3>
+          <span class="modal-app-package" id="modal-package">com.package.name</span>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div>
+          <h4 class="modal-section-title">Overview</h4>
+          <p class="modal-text" id="modal-desc"></p>
+        </div>
+
+        <div>
+          <h4 class="modal-section-title">Key Capabilities &amp; Engineering Highlights</h4>
+          <ul class="modal-list" id="modal-features"></ul>
+        </div>
+
+        <div>
+          <h4 class="modal-section-title">Technologies Used</h4>
+          <div class="app-tech-pills" id="modal-tech"></div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modal-play-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M3.609 1.814L13.793 12 3.61 22.186a2.38 2.38 0 0 1-.22-.988V2.802c0-.36.08-.7.22-.988zm11.242 11.244l2.42 2.42-11.83 6.787 9.41-9.207zm2.42-2.116l-2.42 2.42-9.41-9.208 11.83 6.788zm1.057 1.058l3.056 1.752a1.47 1.47 0 0 1 0 2.548l-3.056 1.752-2.128-2.128 2.128-2.124z"/>
+          </svg>
+          View on Google Play
+        </a>
+        <button type="button" class="btn btn-secondary" onclick="closeAppModal()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notice" id="toast-notice" role="status" aria-live="polite">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--android-green)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+    <span id="toast-message">Copied to clipboard!</span>
+  </div>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="brand-text">
+          <span class="brand-name" style="font-size: 1.3rem;">Subhankar Bagchi</span>
+          <span class="brand-tag">Android Software Engineer &bull; Console ID: 8916256043818582519</span>
+        </div>
+
+        <div style="display: flex; gap: 20px;">
+          <a href="#apps">Apps</a>
+          <a href="#architecture">Architecture</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a href="https://play.google.com/store/apps/developer?id=Subhankar+Bagchi" target="_blank" rel="noopener noreferrer">Google Play</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="disclaimer-text">
+          Google Play and the Google Play logo are trademarks of Google LLC. All Android app titles, package identifiers, and related graphics are copyright of their respective developer Subhankar Bagchi (Developer ID: 8916256043818582519).
+        </p>
+        <p style="margin-top: 10px;">
+          &copy; 2026 Subhankar Bagchi. Built for GitHub Pages &amp; Vercel.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="./js/main.js"></script>
+</body>
+</html>
