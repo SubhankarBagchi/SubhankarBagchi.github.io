@@ -1,8 +1,6 @@
-name: Deploy Portfolio to GitHub Pages with Live Play Store Sync
+name: Google Play Store Auto-Sync
 
 on:
-  push:
-    branches: ["main", "master"]
   schedule:
     # Automatically scan Google Play for new apps and fresh downloads every 24 hours
     - cron: '0 6 * * *'
@@ -10,18 +8,13 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
-  group: "pages"
+  group: "telemetry-sync"
   cancel-in-progress: false
 
 jobs:
-  sync-and-deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  sync-play-store:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
@@ -43,17 +36,3 @@ jobs:
           git add data/stats.json
           git commit -m "chore(telemetry): auto-sync google play statistics [skip ci]" || echo "No stats updates"
           git push || echo "Push skipped"
-
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
-
-      - name: Upload Artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: '.'
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
