@@ -2,7 +2,7 @@
   "developerId": "8916256043818582519",
   "developerName": "Subhankar Bagchi",
   "playStoreUrl": "https://play.google.com/store/apps/developer?id=Subhankar%20Bagchi",
-  "lastSynced": "2026-10-21T19:59:19.182Z",
+  "lastSynced": "2026-10-21T20:12:35.469Z",
   "totals": {
     "totalApps": 6,
     "totalDownloads": "10K+",
@@ -40,7 +40,7 @@
         "Koin DI"
       ],
       "isAutoDiscovered": false,
-      "lastSynced": "2026-10-21T19:59:17.658Z"
+      "lastSynced": "2026-10-21T20:12:34.688Z"
     },
     {
       "id": "nronly",
@@ -68,7 +68,7 @@
         "Battery Optimization"
       ],
       "isAutoDiscovered": false,
-      "lastSynced": "2026-10-21T19:59:17.957Z"
+      "lastSynced": "2026-10-21T20:12:34.819Z"
     },
     {
       "id": "pdfsing",
@@ -96,7 +96,7 @@
         "Android Keystore"
       ],
       "isAutoDiscovered": false,
-      "lastSynced": "2026-10-21T19:59:18.281Z"
+      "lastSynced": "2026-10-21T20:12:34.946Z"
     },
     {
       "id": "wasaver",
@@ -123,7 +123,7 @@
         "Glide / Coil"
       ],
       "isAutoDiscovered": false,
-      "lastSynced": "2026-10-21T19:59:18.586Z"
+      "lastSynced": "2026-10-21T20:12:35.122Z"
     },
     {
       "id": "books",
@@ -150,7 +150,7 @@
         "Room SQLite"
       ],
       "isAutoDiscovered": false,
-      "lastSynced": "2026-10-21T19:59:18.889Z"
+      "lastSynced": "2026-10-21T20:12:35.315Z"
     },
     {
       "id": "alldl",
@@ -177,7 +177,7 @@
         "Foreground Services"
       ],
       "isAutoDiscovered": false,
-      "lastSynced": "2026-10-21T19:59:19.182Z"
+      "lastSynced": "2026-10-21T20:12:35.468Z"
     }
   ]
 }
