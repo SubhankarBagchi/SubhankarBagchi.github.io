@@ -2,10 +2,10 @@
   "developerId": "8916256043818582519",
   "developerName": "Subhankar Bagchi",
   "playStoreUrl": "https://play.google.com/store/apps/developer?id=Subhankar%20Bagchi",
-  "lastSynced": "2026-10-21T20:15:21.670Z",
+  "lastSynced": "2026-12-05T08:46:53.669Z",
   "totals": {
-    "totalApps": 6,
-    "totalDownloads": "10K+",
+    "totalApps": 8,
+    "totalDownloads": "18K+",
     "totalReviews": "430+",
     "averageRating": "4.6",
     "crashFreeRate": "99.9%"
@@ -14,14 +14,14 @@
     {
       "id": "tunify",
       "pkg": "com.allinone.tunify",
-      "title": "Musify: Music and Streaming",
+      "title": "Musify Offline Music Player",
       "category": "Audio & Media",
       "categorySlug": "media",
-      "rating": "4.0 ★",
+      "rating": "4.1 ★",
       "downloads": "10K+",
-      "reviews": "429 Reviews",
+      "reviews": "723 Reviews",
       "icon": "./assets/icons/musify.png",
-      "fallbackIcon": "https://play-lh.googleusercontent.com/LXQPB1yH1iPsFi9FUMYKwFG_AH2O8DPwl5OQZ2ouH6CfrATGFoJHMDMloWwM4bviSvTyownu7jp4W4oZ3nIb=s0-br30",
+      "fallbackIcon": "https://play-lh.googleusercontent.com/pcsb/AEecphZScdEos7PsBreyv7GIoR2PIdML3EWXvDq7DagkEhmTmgVUinrRLjeLGcMzVqBVq4lxvMGM2aDTDh7RkJgzqQ1heRIG2jU=s0-br30",
       "playUrl": "https://play.google.com/store/apps/details?id=com.allinone.tunify",
       "shortDesc": "Published Android application on Google Play Store.",
       "fullDesc": "Production Android application developed by Subhankar Bagchi.",
@@ -40,7 +40,7 @@
         "Koin DI"
       ],
       "isAutoDiscovered": false,
-      "lastSynced": "2026-10-21T20:15:20.967Z"
+      "lastSynced": "2026-12-05T08:46:51.973Z"
     },
     {
       "id": "nronly",
@@ -48,7 +48,7 @@
       "title": "Force 5G Only (4G/5G)",
       "category": "Utilities & Network",
       "categorySlug": "utilities",
-      "rating": "4.0 ★",
+      "rating": "4.1 ★",
       "downloads": "100+",
       "reviews": "Active",
       "icon": "./assets/icons/force5g.png",
@@ -68,7 +68,7 @@
         "Battery Optimization"
       ],
       "isAutoDiscovered": false,
-      "lastSynced": "2026-10-21T20:15:21.126Z"
+      "lastSynced": "2026-12-05T08:46:52.271Z"
     },
     {
       "id": "pdfsing",
@@ -76,8 +76,8 @@
       "title": "PDF Sign: Digital Signature",
       "category": "Productivity & PDF",
       "categorySlug": "productivity",
-      "rating": "4.0 ★",
-      "downloads": "0+",
+      "rating": "4.1 ★",
+      "downloads": "500+",
       "reviews": "Active",
       "icon": "./assets/icons/pdfsign.png",
       "fallbackIcon": "https://play-lh.googleusercontent.com/8DF-90DwQh953GnX0corzLh9w16-bDprnUlGvUxP-iZXyyRCROqGYvAmcJnbO1ag4ibABmxd7rKxRJkdtvvE5w=s0-br30",
@@ -96,19 +96,19 @@
         "Android Keystore"
       ],
       "isAutoDiscovered": false,
-      "lastSynced": "2026-10-21T20:15:21.256Z"
+      "lastSynced": "2026-12-05T08:46:52.570Z"
     },
     {
       "id": "wasaver",
       "pkg": "com.allinone.wasaver",
-      "title": "Recover &amp; Status Saver Pro",
+      "title": "Recover & Status Saver Pro",
       "category": "Utilities & Network",
       "categorySlug": "utilities",
-      "rating": "4.0 ★",
-      "downloads": "100+",
+      "rating": "4.5 ★",
+      "downloads": "1K+",
       "reviews": "Active",
       "icon": "./assets/icons/wasaver.png",
-      "fallbackIcon": "https://play-lh.googleusercontent.com/8Qzy8HlsL6nrWezaeC9O8qEfcSq4tqK364N5Eq7tOHFWyTu6ywB0aNvK0xNmbhIuBPh4e3zOBiETg04U7v5nmMI=s0-br30",
+      "fallbackIcon": "https://play.google.com/favicon.ico",
       "playUrl": "https://play.google.com/store/apps/details?id=com.allinone.wasaver",
       "shortDesc": "Published Android application on Google Play Store.",
       "fullDesc": "Production Android application developed by Subhankar Bagchi.",
@@ -123,7 +123,7 @@
         "Glide / Coil"
       ],
       "isAutoDiscovered": false,
-      "lastSynced": "2026-10-21T20:15:21.389Z"
+      "lastSynced": "2026-12-05T08:46:52.717Z"
     },
     {
       "id": "books",
@@ -131,8 +131,8 @@
       "title": "Books Reader Libri",
       "category": "Productivity & PDF",
       "categorySlug": "productivity",
-      "rating": "4.0 ★",
-      "downloads": "50+",
+      "rating": "2.7 ★",
+      "downloads": "100+",
       "reviews": "Active",
       "icon": "./assets/icons/books.png",
       "fallbackIcon": "https://play-lh.googleusercontent.com/ZeLQvPyrpTWHxXTkGe9dRWjuaBNa1_9ckpm7ipLX2icO6i3R6EQiC5ifWNXxTOr3qSp9wTXk8yY-zt4VZInBKQ=s0-br30",
@@ -150,7 +150,7 @@
         "Room SQLite"
       ],
       "isAutoDiscovered": false,
-      "lastSynced": "2026-10-21T20:15:21.518Z"
+      "lastSynced": "2026-12-05T08:46:52.987Z"
     },
     {
       "id": "alldl",
@@ -158,11 +158,11 @@
       "title": "AnyDL",
       "category": "Audio & Media",
       "categorySlug": "media",
-      "rating": "4.0 ★",
-      "downloads": "100+",
+      "rating": "4.5 ★",
+      "downloads": "1K+",
       "reviews": "Active",
       "icon": "./assets/icons/anydl.png",
-      "fallbackIcon": "https://play-lh.googleusercontent.com/zZ0reXRbaLy8ziBEhLtt5mCLZCdbi_WNkcS6ZUSbXF_R4SpSQyVgfr_kPLL3Qizym1X44yNJCSX59bN91hAP=s0-br30",
+      "fallbackIcon": "https://play.google.com/favicon.ico",
       "playUrl": "https://play.google.com/store/apps/details?id=com.allinone.alldl",
       "shortDesc": "Published Android application on Google Play Store.",
       "fullDesc": "Production Android application developed by Subhankar Bagchi.",
@@ -177,7 +177,65 @@
         "Foreground Services"
       ],
       "isAutoDiscovered": false,
-      "lastSynced": "2026-10-21T20:15:21.670Z"
+      "lastSynced": "2026-12-05T08:46:53.168Z"
+    },
+    {
+      "id": "musify",
+      "pkg": "com.subhankar.musify",
+      "title": "Musify: Music Player & Stream",
+      "category": "Audio & Media",
+      "categorySlug": "media",
+      "rating": "4.1 ★",
+      "downloads": "5K+",
+      "reviews": "Active",
+      "icon": "https://play-lh.googleusercontent.com/viLvA0b-bT-KMFiagQ3SrNxp7zypOTLyXutfHQKFReLoiBFdo70SyZo_4x8VSTEBkr3qdBYNHdR6cwDdsveyyKs=s0-br30",
+      "fallbackIcon": "https://play-lh.googleusercontent.com/viLvA0b-bT-KMFiagQ3SrNxp7zypOTLyXutfHQKFReLoiBFdo70SyZo_4x8VSTEBkr3qdBYNHdR6cwDdsveyyKs=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.subhankar.musify",
+      "shortDesc": "Published Android application on Google Play Store.",
+      "fullDesc": "Production Android application developed by Subhankar Bagchi.",
+      "features": [
+        "High-fidelity audio streaming and offline music playback",
+        "Background playback service with lock screen and notification media controls",
+        "Modern Material 3 interface with adaptive artwork theming"
+      ],
+      "tech": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Media3 ExoPlayer",
+        "Coroutines",
+        "Material 3"
+      ],
+      "isAutoDiscovered": false,
+      "lastSynced": "2026-12-05T08:46:53.415Z"
+    },
+    {
+      "id": "clarify",
+      "pkg": "com.allinone.clarify",
+      "title": "Clarify: AI Photo Enhancer",
+      "category": "Utilities & Network",
+      "categorySlug": "utilities",
+      "rating": "4.1 ★",
+      "downloads": "0+",
+      "reviews": "Active",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY4xXCBVWhqY1zmBOttjIL8ek_KNt0qLNmMxQpKgTfU_3P4Kfd_wpOo1lgyV9xinXrcVAHeyvRxBbSyCY4jK-4oBy69ito=s0-br30",
+      "fallbackIcon": "https://play-lh.googleusercontent.com/pcsb/AEecphY4xXCBVWhqY1zmBOttjIL8ek_KNt0qLNmMxQpKgTfU_3P4Kfd_wpOo1lgyV9xinXrcVAHeyvRxBbSyCY4jK-4oBy69ito=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.allinone.clarify",
+      "shortDesc": "Published Android application on Google Play Store.",
+      "fullDesc": "Production Android application developed by Subhankar Bagchi.",
+      "features": [
+        "AI-powered photo enhancement, sharpening, and resolution upscaling",
+        "Fast on-device image processing with privacy-first local storage",
+        "One-tap before/after comparison and high-resolution export"
+      ],
+      "tech": [
+        "Kotlin",
+        "Jetpack Compose",
+        "On-Device AI",
+        "CameraX",
+        "Material 3"
+      ],
+      "isAutoDiscovered": false,
+      "lastSynced": "2026-12-05T08:46:53.669Z"
     }
   ]
 }

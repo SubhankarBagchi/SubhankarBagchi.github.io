@@ -150,6 +150,48 @@ let APPS_DATA = [
       'Batch download queues with WiFi-only restriction options to save mobile data'
     ],
     tech: ['Kotlin', 'WorkManager', 'OkHttp Network Stack', 'Foreground Services', 'Biometric Keystore']
+  },
+  {
+    id: 'musify',
+    pkg: 'com.subhankar.musify',
+    title: 'Musify: Music Player & Stream',
+    category: 'Audio & Media',
+    categorySlug: 'media',
+    rating: '4.1 ★',
+    downloads: '5K+',
+    reviews: 'Active',
+    icon: 'https://play-lh.googleusercontent.com/viLvA0b-bT-KMFiagQ3SrNxp7zypOTLyXutfHQKFReLoiBFdo70SyZo_4x8VSTEBkr3qdBYNHdR6cwDdsveyyKs=s0-br30',
+    fallbackIcon: 'https://play-lh.googleusercontent.com/viLvA0b-bT-KMFiagQ3SrNxp7zypOTLyXutfHQKFReLoiBFdo70SyZo_4x8VSTEBkr3qdBYNHdR6cwDdsveyyKs=s0-br30',
+    playUrl: 'https://play.google.com/store/apps/details?id=com.subhankar.musify',
+    shortDesc: 'High-fidelity music streaming and offline audio player with background playback, Material 3 UI, and adaptive artwork theming.',
+    fullDesc: 'Musify: Music Player & Stream delivers smooth audio streaming and local playback powered by Media3 ExoPlayer, background notification controls, and a clean Material 3 interface.',
+    features: [
+      'High-fidelity audio streaming and offline music playback',
+      'Background playback service with lock screen and notification media controls',
+      'Modern Material 3 interface with adaptive artwork theming'
+    ],
+    tech: ['Kotlin', 'Jetpack Compose', 'Media3 ExoPlayer', 'Coroutines', 'Material 3']
+  },
+  {
+    id: 'clarify',
+    pkg: 'com.allinone.clarify',
+    title: 'Clarify: AI Photo Enhancer',
+    category: 'Utilities & Network',
+    categorySlug: 'utilities',
+    rating: '4.1 ★',
+    downloads: '0+',
+    reviews: 'Active',
+    icon: 'https://play-lh.googleusercontent.com/pcsb/AEecphY4xXCBVWhqY1zmBOttjIL8ek_KNt0qLNmMxQpKgTfU_3P4Kfd_wpOo1lgyV9xinXrcVAHeyvRxBbSyCY4jK-4oBy69ito=s0-br30',
+    fallbackIcon: 'https://play-lh.googleusercontent.com/pcsb/AEecphY4xXCBVWhqY1zmBOttjIL8ek_KNt0qLNmMxQpKgTfU_3P4Kfd_wpOo1lgyV9xinXrcVAHeyvRxBbSyCY4jK-4oBy69ito=s0-br30',
+    playUrl: 'https://play.google.com/store/apps/details?id=com.allinone.clarify',
+    shortDesc: 'AI-powered photo enhancer for sharpening blurry images, upscaling resolution, and restoring crisp details on-device.',
+    fullDesc: 'Clarify: AI Photo Enhancer uses on-device image processing to restore clarity, sharpen details, and upscale photos with privacy-first local execution.',
+    features: [
+      'AI-powered photo enhancement, sharpening, and resolution upscaling',
+      'Fast on-device image processing with privacy-first local storage',
+      'One-tap before/after comparison and high-resolution export'
+    ],
+    tech: ['Kotlin', 'Jetpack Compose', 'On-Device AI', 'CameraX', 'Material 3']
   }
 ];
 

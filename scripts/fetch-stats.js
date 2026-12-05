@@ -46,6 +46,7 @@ const KNOWN_METADATA = {
     ]
   },
   'com.allinone.wasaver': {
+    title: 'Recover & Status Saver Pro',
     category: 'Utilities & Network',
     categorySlug: 'utilities',
     localIcon: './assets/icons/wasaver.png',
@@ -56,6 +57,7 @@ const KNOWN_METADATA = {
     ]
   },
   'com.allinone.books': {
+    title: 'Books Reader Libri',
     category: 'Productivity & PDF',
     categorySlug: 'productivity',
     localIcon: './assets/icons/books.png',
@@ -66,6 +68,7 @@ const KNOWN_METADATA = {
     ]
   },
   'com.allinone.alldl': {
+    title: 'AnyDL',
     category: 'Audio & Media',
     categorySlug: 'media',
     localIcon: './assets/icons/anydl.png',
@@ -73,6 +76,28 @@ const KNOWN_METADATA = {
     features: [
       'Multi-threaded download engine with up to 500% speed acceleration',
       'Background download worker with seamless pause, resume, and auto-retry'
+    ]
+  },
+  'com.subhankar.musify': {
+    title: 'Musify: Music Player & Stream',
+    category: 'Audio & Media',
+    categorySlug: 'media',
+    tech: ['Kotlin', 'Jetpack Compose', 'Media3 ExoPlayer', 'Coroutines', 'Material 3'],
+    features: [
+      'High-fidelity audio streaming and offline music playback',
+      'Background playback service with lock screen and notification media controls',
+      'Modern Material 3 interface with adaptive artwork theming'
+    ]
+  },
+  'com.allinone.clarify': {
+    title: 'Clarify: AI Photo Enhancer',
+    category: 'Utilities & Network',
+    categorySlug: 'utilities',
+    tech: ['Kotlin', 'Jetpack Compose', 'On-Device AI', 'CameraX', 'Material 3'],
+    features: [
+      'AI-powered photo enhancement, sharpening, and resolution upscaling',
+      'Fast on-device image processing with privacy-first local storage',
+      'One-tap before/after comparison and high-resolution export'
     ]
   }
 };
@@ -127,8 +152,17 @@ async function fetchAppDetails(pkg) {
   const starMatch = html.match(/aria-label="Rated ([0-9.]+) stars out of five stars"/i)
     || html.match(/<div class="TT9eCd">([0-9.]+)<\/div>/i);
 
-  const cleanTitle = titleMatch ? titleMatch[1].replace(' - Apps on Google Play', '').trim() : pkg;
+  const decodeHtml = (str) => str
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>');
+
   const known = KNOWN_METADATA[pkg] || {};
+  const cleanTitle = titleMatch
+    ? decodeHtml(titleMatch[1].replace(' - Apps on Google Play', '').trim())
+    : (known.title || pkg);
 
   return {
     id: pkg.split('.').pop() || pkg,
@@ -142,8 +176,8 @@ async function fetchAppDetails(pkg) {
     icon: known.localIcon || (imageMatch ? imageMatch[1] : './assets/icons/musify.png'),
     fallbackIcon: imageMatch ? imageMatch[1] : 'https://play.google.com/favicon.ico',
     playUrl: `https://play.google.com/store/apps/details?id=${pkg}`,
-    shortDesc: descMatch ? descMatch[1].slice(0, 150) + '...' : 'Published Android application on Google Play Store.',
-    fullDesc: descMatch ? descMatch[1] : 'Production Android application developed by Subhankar Bagchi.',
+    shortDesc: descMatch ? decodeHtml(descMatch[1]).slice(0, 150) + '...' : 'Published Android application on Google Play Store.',
+    fullDesc: descMatch ? decodeHtml(descMatch[1]) : 'Production Android application developed by Subhankar Bagchi.',
     features: known.features || [
       'Engineered with modern Kotlin & Android architecture',
       'Optimized for battery efficiency, low memory footprint, and high speed',
